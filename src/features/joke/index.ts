@@ -1,0 +1,1 @@
+export { JokeGenerator } from './JokeGenerator';
